@@ -1,0 +1,28 @@
+body{
+    background-color: aqua;
+}
+div p{
+    color: red;
+}
+h2 + p{
+    color: blue;
+}
+h2 ~ p{
+    color: yellow;
+}
+a:link{
+    color: green;
+    background: yellow;
+}
+a:visited{
+    color: purple;
+    background: red;
+}
+a:hover{
+    color: red;
+    background: blue;
+}
+a:active{
+    color: orange;
+    background: green;
+}

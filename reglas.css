@@ -1,0 +1,17 @@
+body{
+    background-color: gold;
+}
+li:nth-child(even){
+    color: gray;
+}
+li::before{
+    content: "==>";
+}
+li:hover{
+    cursor: pointer;
+    background-color: yellow;
+}
+
+li:active::after{
+    content: " \\/";
+}
